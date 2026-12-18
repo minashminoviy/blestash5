@@ -15,7 +15,7 @@ section.header { text-align: center;
 border-image: fill 0 linear-gradient(45deg, #0008, #0008); */
 }
 section.header .title {  /* max-width: 80rem; */
-font-size: calc(20px + (100 - 20) * ((100vw - 300px) / (1600 - 300)));
+font-size: calc(20px + (100 - 20) * ((100vw - 500px) / (1600 - 300)));
 font-weight: 200;
 background: linear-gradient(to right, orangered 50%, dodgerblue 60%);
 background-size: 200% auto;
@@ -29,7 +29,7 @@ display: inline-block;
 
 section.header2 { text-align: center; }
 section.header2 .title {  /* max-width: 80rem; */
-font-size: calc(20px + (100 - 20) * ((100vw - 300px) / (1600 - 300)));
+font-size: calc(20px + (100 - 20) * ((100vw - 500px) / (1600 - 300)));
 font-weight: 200;
 background: linear-gradient(to right, rgb(255, 0, 208) 50%, rgb(7, 168, 18) 60%);
 background-size: 200% auto;
@@ -51,8 +51,7 @@ width: 90%;
 margin: 0 auto;
 gap: 1.2rem;
 }
-
-button.tutorial {
+/* button.tutorial {
 display: block;
 margin: .3rem auto; 
 border: 0;
@@ -70,7 +69,7 @@ gap: 1.5rem;
 button.tutorial i {
 font-size: calc(15px + (30 - 15) * ((100vw - 300px) / (1600 - 300)));
 color: red;
-}
+} */
 .modalBox {
 display: block;
 position: fixed;

@@ -4,6 +4,7 @@ let title = document.querySelector('.main-video .title');
 listVideo.forEach(video =>{
     video.onclick = () =>{ 
 		document.getElementById("zapoln").style.display = "none";
+		document.getElementById("mx-auto").style.display = "none";
 		document.getElementById("pokaz").style.display = "block";
 		listVideo.forEach(vid => vid.classList.remove('active'));
 		video.classList.add('active');
@@ -18,18 +19,24 @@ listVideo.forEach(video =>{
 
 function ubrat(){
 	document.getElementById("pokaz").style.display = "none";
+	document.getElementById("mx-auto").style.display = "block";
 	document.getElementById("zapoln").style.display = "block";
 }
 function vernut(){
 	document.getElementById("pokaz").style.display = "block";
+	document.getElementById("mx-auto").style.display = "none";
 	document.getElementById("zapoln").style.display = "none";
 }
 
 var a;
 function mychfont()
 {
-if(a==1) { document.getElementById("zapoln").style.fontFamily = "Hangyaboly"; 
+if(a==1) { document.getElementById("gltx").style.fontFamily = "Hangyaboly"; 
+document.getElementById("gltx").style.fontSize = '24px'; 
+document.getElementById("gltx").style.color = 'greenyellow'; 
 return a=0; }
-else{ document.getElementById("zapoln").style.fontFamily = "BookAntiqua"; 
+else{ document.getElementById("gltx").style.fontFamily = "BookAntiqua";
+document.getElementById("gltx").style.fontSize = "23px";
+document.getElementById("gltx").style.color = 'lightblue'; 
 return a=1; }
 }
